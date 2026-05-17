@@ -1,0 +1,22 @@
+
+STOCK MARKET DATA ANALYSIS REPORT
+
+Stock Symbol: AAPL
+
+Latest Closing Price: $250.42
+SMA 20: $249.81
+SMA 50: $237.60
+EMA 20: $249.08
+RSI 14: 56.68
+MACD: 5.09
+
+Trading Signal: HOLD
+
+Backtest Summary:
+Total Return: 42.94%
+Max Drawdown: -13.12%
+Sharpe Ratio: 1.28
+
+DISCLAIMER:
+This project is for educational purposes only.
+This is not financial advice.

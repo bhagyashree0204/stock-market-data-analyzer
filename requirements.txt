@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+plotly
+yfinance
+fastapi
+uvicorn
+ta
+mysql-connector-python
